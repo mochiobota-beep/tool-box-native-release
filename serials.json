@@ -1,6 +1,15 @@
 {
-    "updatedAt":  "2026-12-22T04:56:41.6494088+09:00",
+    "updatedAt":  "2026-12-22T05:02:07.1980615+09:00",
     "serials":  [
+                    {
+                        "code":  "MERRYCHRISTMAS",
+                        "kind":  "xmas_coin",
+                        "amount":  200,
+                        "expiresAt":  "2026-12-26T23:59:59+09:00",
+                        "memo":  "メリークリスマス",
+                        "disabled":  false,
+                        "createdAt":  "2026/12/22"
+                    },
                     {
                         "code":  "HAPPYHOLIDAY",
                         "kind":  "xmas_coin",
